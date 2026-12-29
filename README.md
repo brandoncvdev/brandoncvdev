@@ -105,9 +105,9 @@ systems, defining patterns and making technical decisions that keep products mai
 
 AI is part of how I build software every day, not a side experiment:
 
-* **Agent-driven development** with Claude Code and Codex: spec → implementation → review, with human judgment on every change.
-* **Spec-driven development** so agents work from clear requirements instead of vague prompts.
-* **MCP servers** (Context7, Angular CLI) to give agents up-to-date documentation.
+* **Agent-driven development** with Claude Code and Codex, with human judgment on every change.
+* **ODD (Organic Driven Development)** as my workflow with agents: explore the code first, size the task, track specs and tasks in a feature document, implement task by task with test-first where it applies, and verify before closing.
+* **MCP servers** (Context7, Angular CLI, React) to give agents up-to-date documentation.
 * **Local LLMs**: running Meta's Llama models with Ollama on my own infrastructure, without sending data to third parties.
 * **Conversational bots** on Telegram and WhatsApp as operational interfaces for real businesses.
 
